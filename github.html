@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Institute of Technology</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+        .navbar {
+            background-color: rgba(15, 23, 42, 0.95) !important;
+            backdrop-filter: blur(8px);
+            padding: 1rem 0;
+        }
+        .navbar-brand {
+            font-size: 1.4rem;
+            letter-spacing: -0.5px;
+        }
+        .nav-link {
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center center/cover;
+            height: 65vh;
+            color: white;
+        }
+        .hero-section h1 {
+            letter-spacing: -1px;
+        }
+        .btn-custom-primary {
+            background-color: #2563eb;
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            border: none;
+            transition: all 0.2s ease;
+        }
+        .btn-custom-primary:hover {
+            background-color: #1d4ed8;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+        }
+        .card {
+            border: none;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+        }
+        .card-title {
+            color: #0f172a;
+            font-size: 1.25rem;
+        }
+        .card-text {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .btn-card-outline {
+            border: 2px solid #e2e8f0;
+            color: #475569;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 0.5rem 1.25rem;
+            transition: all 0.2s ease;
+        }
+        .btn-card-outline:hover {
+            border-color: #2563eb;
+            background-color: #2563eb;
+            color: white;
+        }
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+        }
+        footer h5 {
+            color: #f8fafc;
+            letter-spacing: 0.5px;
+        }
+        footer hr {
+            border-color: #334155;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white" href="#">Apex Institute</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-autogap-2">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section d-flex align-items-center text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Shaping Tomorrow's Leaders</h1>
+            <p class="lead mb-4 fs-4 text-light opacity-90">Join a community dedicated to innovation, research, and academic excellence.</p>
+            <a href="#departments" class="btn btn-custom-primary text-decoration-none">Explore Programs</a>
+        </div>
+    </header>
+
+    <main class="container my-5 py-4" id="departments">
+        <h2 class="text-center mb-2 fw-bold text-dark">Our Academic Departments</h2>
+        <p class="text-center text-muted mb-5">Discover world-class education tailored to your ambitions.</p>
+        <div class="row g-4">
+            
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=400" class="card-img-top" alt="Computer Science">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title fw-bold mb-3">Computer Science & AI</h5>
+                            <p class="card-text mb-4">Dive into software engineering, artificial intelligence, and cybersecurity with hands-on labs.</p>
+                        </div>
+                        <a href="#" class="btn btn-card-outline btn-sm align-self-start text-decoration-none">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=400" class="card-img-top" alt="Business School">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title fw-bold mb-3">Business School</h5>
+                            <p class="card-text mb-4">Master leadership, global economics, and entrepreneurship in a highly collaborative environment.</p>
+                        </div>
+                        <a href="#" class="btn btn-card-outline btn-sm align-self-start text-decoration-none">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0bc?q=80&w=400" class="card-img-top" alt="Mechanical Engineering">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title fw-bold mb-3">Mechanical & Aerospace</h5>
+                            <p class="card-text mb-4">Design the future with cutting-edge coursework in robotics, thermodynamics, and fluid mechanics.</p>
+                        </div>
+                        <a href="#" class="btn btn-card-outline btn-sm align-self-start text-decoration-none">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="pt-5 pb-3 mt-5" id="contact">
+        <div class="container text-center text-md-start">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h5 class="text-uppercase fw-bold mb-3 text-white">Apex Institute</h5>
+                    <p class="pe-md-5">Building a brighter future through world-class education, transformative research, and comprehensive student development initiatives.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5 class="text-uppercase fw-bold mb-3">Contact Information</h5>
+                    <p class="mb-2">Email: info@apexinstitute.edu</p>
+                    <p>Phone: +1 (555) 019-2834</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <small class="opacity-70">&copy; 2026 Apex Institute of Technology. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
